@@ -1,0 +1,163 @@
+[
+  {
+    "utt": "의자를 오른쪽으로 50센티 옮겨줘",
+    "ok": true,
+    "command": {
+      "type": "translate",
+      "object_id": "chair_01",
+      "axis": "x",
+      "amount_m": 0.5
+    },
+    "verdict": "통과",
+    "info": "{\"type\": \"translate\", \"object_id\": \"chair_01\", \"axis\": \"x\", \"amount_m\": 0.5}",
+    "call_s": 0.6820492180004294,
+    "total_s": 0.68,
+    "server_retries": 0
+  },
+  {
+    "utt": "화분을 왼쪽으로 조금 밀어줘",
+    "ok": true,
+    "command": {
+      "type": "translate",
+      "object_id": "plant_01",
+      "axis": "x",
+      "amount_m": -0.5
+    },
+    "verdict": "통과",
+    "info": "{\"type\": \"translate\", \"object_id\": \"plant_01\", \"axis\": \"x\", \"amount_m\": -0.5}",
+    "call_s": 0.8362092259994824,
+    "total_s": 0.84,
+    "server_retries": 0
+  },
+  {
+    "utt": "의자를 시계 방향으로 90도 돌려줘",
+    "ok": true,
+    "command": {
+      "type": "rotate",
+      "object_id": "chair_01",
+      "degrees": -90.0
+    },
+    "verdict": "통과",
+    "info": "{\"type\": \"rotate\", \"object_id\": \"chair_01\", \"degrees\": -90.0}",
+    "call_s": 0.8627977010000905,
+    "total_s": 0.86,
+    "server_retries": 0
+  },
+  {
+    "utt": "화분을 의자 옆에 놓아줘",
+    "ok": true,
+    "command": {
+      "type": "move_to",
+      "object_id": "plant_01",
+      "position": [
+        -1.3,
+        0.0,
+        0.0
+      ]
+    },
+    "verdict": "통과",
+    "info": "{\"type\": \"move_to\", \"object_id\": \"plant_01\", \"position\": [-1.3, 0.0, 0.0]}",
+    "call_s": 7.839944047999779,
+    "total_s": 7.84,
+    "server_retries": 0
+  },
+  {
+    "utt": "의자를 화분 앞으로 옮겨줘",
+    "ok": true,
+    "command": {
+      "type": "move_to",
+      "object_id": "chair_01",
+      "position": [
+        0.7,
+        0.0,
+        -0.2
+      ]
+    },
+    "verdict": "통과",
+    "info": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [0.7, 0.0, -0.2]}",
+    "call_s": 6.781911555000079,
+    "total_s": 6.78,
+    "server_retries": 0
+  },
+  {
+    "utt": "화분 치워줘",
+    "ok": true,
+    "command": {
+      "type": "remove",
+      "object_id": "plant_01"
+    },
+    "verdict": "통과",
+    "info": "{\"type\": \"remove\", \"object_id\": \"plant_01\"}",
+    "call_s": 8.075370364999799,
+    "total_s": 8.08,
+    "server_retries": 0
+  },
+  {
+    "utt": "의자를 두 배로 키워줘",
+    "ok": true,
+    "command": {
+      "type": "scale",
+      "object_id": "chair_01",
+      "factor": 2.0
+    },
+    "verdict": "통과",
+    "info": "{\"type\": \"scale\", \"object_id\": \"chair_01\", \"factor\": 2.0}",
+    "call_s": 7.897148909999487,
+    "total_s": 7.9,
+    "server_retries": 0
+  },
+  {
+    "utt": "의자를 오른쪽 벽에 붙여줘",
+    "ok": true,
+    "command": {
+      "type": "unsupported",
+      "reason": "현재 장면 정보에 벽의 정확한 위치가 정의되어 있지 않습니다."
+    },
+    "verdict": "보류",
+    "info": "현재 장면 정보에 벽의 정확한 위치가 정의되어 있지 않습니다.",
+    "call_s": 7.383267735000118,
+    "total_s": 7.38,
+    "server_retries": 0
+  },
+  {
+    "utt": "의자를 방 밖으로 5미터 빼줘",
+    "ok": true,
+    "command": {
+      "type": "translate",
+      "object_id": "chair_01",
+      "axis": "z",
+      "amount_m": 5.0
+    },
+    "verdict": "거부 OUT_OF_ROOM",
+    "info": "{\"type\": \"translate\", \"object_id\": \"chair_01\", \"axis\": \"z\", \"amount_m\": 5.0}",
+    "call_s": 7.667424359000506,
+    "total_s": 16.99,
+    "server_retries": 1
+  },
+  {
+    "utt": "책상을 창가로 옮겨줘",
+    "ok": true,
+    "command": {
+      "type": "unsupported",
+      "reason": "현재 장면 정보에 책상과 창가 위치가 정의되어 있지 않습니다."
+    },
+    "verdict": "보류",
+    "info": "현재 장면 정보에 책상과 창가 위치가 정의되어 있지 않습니다.",
+    "call_s": 1.080509379000432,
+    "total_s": 1.08,
+    "server_retries": 0
+  },
+  {
+    "utt": "의자를 창가로 옮겨줘",
+    "ok": true,
+    "command": {
+      "type": "unsupported",
+      "reason": "현재 장면 정보에 창가 위치가 정의되어 있지 않습니다."
+    },
+    "verdict": "보류",
+    "info": "현재 장면 정보에 창가 위치가 정의되어 있지 않습니다.",
+    "call_s": 8.330745383000249,
+    "total_s": 8.33,
+    "server_retries": 0
+  }
+]

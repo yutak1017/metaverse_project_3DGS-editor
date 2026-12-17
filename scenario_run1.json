@@ -1,0 +1,957 @@
+[
+ {
+  "id": "S1",
+  "name": "받침 지키기",
+  "steps": [
+   {
+    "step": 1,
+    "utt": "화분을 탁자 위에 올려줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "move_to",
+     "object_id": "plant_01",
+     "position": [
+      0.0,
+      0.5,
+      -1.0
+     ]
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 765.9,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.0,
+       0.5,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 2,
+    "utt": "탁자를 왼쪽으로 1미터 옮겨줘",
+    "expect": [
+     "rejected"
+    ],
+    "cand": {
+     "type": "translate",
+     "object_id": "table_01",
+     "axis": "x",
+     "amount_m": -1.0
+    },
+    "outcome": "rejected",
+    "codes": [
+     "FLOATING"
+    ],
+    "message": "[FLOATING] 'plant_01' 가 받침을 잃고 공중에 뜬다 ('table_01' 를 바꾼 결과)",
+    "alternative": null,
+    "parse_ms": 738.7,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "preserved": true,
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.0,
+       0.5,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 3,
+    "utt": "화분을 탁자에서 내려서 탁자 오른쪽 바닥에 놓아줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "move_to",
+     "object_id": "plant_01",
+     "position": [
+      0.7,
+      0.0,
+      -1.0
+     ]
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 939.7,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 4,
+    "utt": "탁자를 왼쪽으로 1미터 옮겨줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "translate",
+     "object_id": "table_01",
+     "axis": "x",
+     "amount_m": -1.0
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 773.4,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       -1.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   }
+  ],
+  "final_ok": true
+ },
+ {
+  "id": "S2",
+  "name": "거부 후 대안 위치",
+  "steps": [
+   {
+    "step": 1,
+    "utt": "의자를 오른쪽으로 3미터 옮겨줘",
+    "expect": [
+     "rejected"
+    ],
+    "cand": {
+     "type": "translate",
+     "object_id": "chair_01",
+     "axis": "x",
+     "amount_m": 3.0
+    },
+    "outcome": "rejected",
+    "codes": [
+     "OUT_OF_ROOM"
+    ],
+    "message": "[OUT_OF_ROOM] 'chair_01' 가 방 밖으로 최대 0.56m 벗어난다",
+    "alternative": {
+     "command": {
+      "type": "move_to",
+      "object_id": "chair_01",
+      "position": [
+       1.733,
+       0.0,
+       0.0
+      ]
+     },
+     "message": "대안: chair_01 를 오른쪽 벽에 붙인 위치 (1.73, 0.00, 0.00) 로 옮길 수 있습니다",
+     "accepted": true
+    },
+    "parse_ms": 591.9,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       1.733,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 2,
+    "utt": "화분을 의자 앞에 놓아줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "move_to",
+     "object_id": "plant_01",
+     "position": [
+      1.73,
+      0.0,
+      -0.55
+     ]
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 691.1,
+    "outcome_ok": true,
+    "state_ok": false,
+    "state_why": "관계 front_of chair_01 불만족",
+    "pass": false,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       1.733,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       1.73,
+       0.0,
+       -0.55
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 3,
+    "utt": "의자를 처음 자리로 되돌려줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "reset",
+     "object_id": "chair_01"
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 623.9,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       1.73,
+       0.0,
+       -0.55
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   }
+  ],
+  "final_ok": true
+ },
+ {
+  "id": "S3",
+  "name": "색과 위치는 따로",
+  "steps": [
+   {
+    "step": 1,
+    "utt": "탁자를 파란색으로 칠해줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "set_color",
+     "object_id": "table_01",
+     "rgb": [
+      40,
+      80,
+      220
+     ]
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 732.6,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": [
+       40,
+       80,
+       220
+      ]
+     }
+    ]
+   },
+   {
+    "step": 2,
+    "utt": "탁자를 앞으로 1미터 당겨줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "translate",
+     "object_id": "table_01",
+     "axis": "z",
+     "amount_m": 1.0
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 861.8,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": [
+       40,
+       80,
+       220
+      ]
+     }
+    ]
+   },
+   {
+    "step": 3,
+    "utt": "탁자 색만 원래대로 돌려줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "reset_color",
+     "object_id": "table_01"
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 570.3,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 4,
+    "utt": "탁자를 처음 상태로 되돌려",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "reset",
+     "object_id": "table_01"
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 596.3,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   }
+  ],
+  "final_ok": true
+ },
+ {
+  "id": "S4",
+  "name": "삭제와 되살리기",
+  "steps": [
+   {
+    "step": 1,
+    "utt": "화분을 치워줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "remove",
+     "object_id": "plant_01"
+    },
+    "outcome": "applied",
+    "codes": [],
+    "message": "",
+    "alternative": null,
+    "parse_ms": 599.7,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": false,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 2,
+    "utt": "화분을 왼쪽으로 1미터 옮겨줘",
+    "expect": [
+     "deferred",
+     "rejected"
+    ],
+    "cand": {
+     "type": "unsupported",
+     "reason": "현재 장면 정보에 화분이 정의되어 있지 않습니다."
+    },
+    "outcome": "deferred",
+    "codes": [],
+    "message": "현재 장면 정보에 화분이 정의되어 있지 않습니다.",
+    "alternative": null,
+    "parse_ms": 701.4,
+    "outcome_ok": true,
+    "state_ok": true,
+    "state_why": "",
+    "preserved": true,
+    "pass": true,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": false,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 3,
+    "utt": "삭제한 화분을 처음 상태로 되돌려줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "unsupported",
+     "reason": "삭제된 객체를 처음 상태로 되돌리는 기능은 지원되지 않습니다."
+    },
+    "outcome": "deferred",
+    "codes": [],
+    "message": "삭제된 객체를 처음 상태로 되돌리는 기능은 지원되지 않습니다.",
+    "alternative": null,
+    "parse_ms": 640.1,
+    "outcome_ok": false,
+    "state_ok": false,
+    "state_why": "visible=False",
+    "preserved": true,
+    "pass": false,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": false,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   },
+   {
+    "step": 4,
+    "utt": "화분을 의자 오른쪽에 놓아줘",
+    "expect": [
+     "applied"
+    ],
+    "cand": {
+     "type": "unsupported",
+     "reason": "현재 장면 정보에 화분(plant_01)이 삭제되어 존재하지 않습니다."
+    },
+    "outcome": "deferred",
+    "codes": [],
+    "message": "현재 장면 정보에 화분(plant_01)이 삭제되어 존재하지 않습니다.",
+    "alternative": null,
+    "parse_ms": 758.8,
+    "outcome_ok": false,
+    "state_ok": false,
+    "state_why": "관계 gap_le chair_01 불만족",
+    "preserved": true,
+    "pass": false,
+    "state_after": [
+     {
+      "id": "chair_01",
+      "position": [
+       -0.7,
+       0.0,
+       0.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     },
+     {
+      "id": "plant_01",
+      "position": [
+       0.7,
+       0.0,
+       0.3
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": false,
+      "color": null
+     },
+     {
+      "id": "table_01",
+      "position": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "rotation_y": 0.0,
+      "scale": 1.0,
+      "visible": true,
+      "color": null
+     }
+    ]
+   }
+  ],
+  "final_ok": false
+ }
+]

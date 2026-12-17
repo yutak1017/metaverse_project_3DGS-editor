@@ -1,0 +1,48 @@
+{
+  "room": {
+    "width": 4.0,
+    "depth": 5.0,
+    "height": 2.6
+  },
+  "assets": [
+    {
+      "id": "chair_01",
+      "name": "의자",
+      "file": "chair.ply",
+      "height_m": 0.9,
+      "up_axis": "-y",
+      "position": [
+        -0.7,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0
+    },
+    {
+      "id": "plant_01",
+      "name": "화분",
+      "file": "flower.ply",
+      "height_m": 0.4,
+      "up_axis": "-y",
+      "position": [
+        0.7,
+        0.0,
+        0.3
+      ],
+      "rotation_y": 0.0
+    },
+    {
+      "id": "table_01",
+      "name": "탁자",
+      "file": "table.ply",
+      "height_m": 0.5,
+      "up_axis": "-y",
+      "position": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "rotation_y": 0.0
+    }
+  ]
+}

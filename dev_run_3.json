@@ -1,0 +1,402 @@
+{
+  "gemini-3.5-flash-lite / thinking=None / temperature=default": [
+    {
+      "utt": "의자를 오른쪽으로 50센티 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "chair_01",
+        "axis": "x",
+        "amount_m": 0.5
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"translate\", \"object_id\": \"chair_01\", \"axis\": \"x\", \"amount_m\": 0.5}",
+      "error_code": null,
+      "call_s": 4.14,
+      "total_s": 4.14,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "화분을 왼쪽으로 조금 밀어줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "plant_01",
+        "axis": "x",
+        "amount_m": -0.5
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"translate\", \"object_id\": \"plant_01\", \"axis\": \"x\", \"amount_m\": -0.5}",
+      "error_code": null,
+      "call_s": 1.58,
+      "total_s": 1.58,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 시계 방향으로 90도 돌려줘",
+      "ok": true,
+      "command": {
+        "type": "rotate",
+        "object_id": "chair_01",
+        "degrees": -90.0
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"rotate\", \"object_id\": \"chair_01\", \"degrees\": -90.0}",
+      "error_code": null,
+      "call_s": 2.23,
+      "total_s": 2.23,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "화분을 의자 옆에 놓아줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "plant_01",
+        "position": [
+          -0.3,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"plant_01\", \"position\": [-0.3, 0.0, 0.0]}",
+      "error_code": null,
+      "call_s": 2.21,
+      "total_s": 2.21,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 화분 앞으로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          0.7,
+          0.0,
+          -0.2
+        ]
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [0.7, 0.0, -0.2]}",
+      "error_code": null,
+      "call_s": 1.88,
+      "total_s": 1.88,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "화분 치워줘",
+      "ok": true,
+      "command": {
+        "type": "remove",
+        "object_id": "plant_01"
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"remove\", \"object_id\": \"plant_01\"}",
+      "error_code": null,
+      "call_s": 3.7,
+      "total_s": 3.7,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 두 배로 키워줘",
+      "ok": true,
+      "command": {
+        "type": "scale",
+        "object_id": "chair_01",
+        "factor": 2.0
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"scale\", \"object_id\": \"chair_01\", \"factor\": 2.0}",
+      "error_code": null,
+      "call_s": 3.5,
+      "total_s": 3.5,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 오른쪽 벽에 붙여줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          1.735,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [1.735, 0.0, 0.0]}",
+      "error_code": null,
+      "call_s": 1.58,
+      "total_s": 1.58,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 방 밖으로 5미터 빼줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "chair_01",
+        "axis": "z",
+        "amount_m": 5.0
+      },
+      "verdict": "거부 OUT_OF_ROOM",
+      "info": "{\"type\": \"translate\", \"object_id\": \"chair_01\", \"axis\": \"z\", \"amount_m\": 5.0}",
+      "error_code": null,
+      "call_s": 2.27,
+      "total_s": 2.27,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "책상을 창가로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "desk",
+        "position": [
+          0.0,
+          0.0,
+          -2.5
+        ]
+      },
+      "verdict": "거부 UNKNOWN_OBJECT",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"desk\", \"position\": [0.0, 0.0, -2.5]}",
+      "error_code": null,
+      "call_s": 2.47,
+      "total_s": 2.47,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 창가로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          -2.0,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "거부 OUT_OF_ROOM",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [-2.0, 0.0, 0.0]}",
+      "error_code": null,
+      "call_s": 3.91,
+      "total_s": 3.91,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    }
+  ],
+  "gemini-3.1-flash-lite / thinking=None / temperature=default": [
+    {
+      "utt": "의자를 오른쪽으로 50센티 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "chair_01",
+        "axis": "x",
+        "amount_m": 0.5
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"translate\", \"object_id\": \"chair_01\", \"axis\": \"x\", \"amount_m\": 0.5}",
+      "error_code": null,
+      "call_s": 1.05,
+      "total_s": 1.05,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "화분을 왼쪽으로 조금 밀어줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "plant_01",
+        "axis": "x",
+        "amount_m": -0.5
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"translate\", \"object_id\": \"plant_01\", \"axis\": \"x\", \"amount_m\": -0.5}",
+      "error_code": null,
+      "call_s": 1.1,
+      "total_s": 1.1,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 시계 방향으로 90도 돌려줘",
+      "ok": true,
+      "command": {
+        "type": "rotate",
+        "object_id": "chair_01",
+        "degrees": -90.0
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"rotate\", \"object_id\": \"chair_01\", \"degrees\": -90.0}",
+      "error_code": null,
+      "call_s": 1.08,
+      "total_s": 1.08,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "화분을 의자 옆에 놓아줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "plant_01",
+        "position": [
+          -0.3,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"plant_01\", \"position\": [-0.3, 0.0, 0.0]}",
+      "error_code": null,
+      "call_s": 1.03,
+      "total_s": 1.03,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 화분 앞으로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          0.7,
+          0.0,
+          0.6
+        ]
+      },
+      "verdict": "거부 COLLISION",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [0.7, 0.0, 0.6]}",
+      "error_code": null,
+      "call_s": 0.71,
+      "total_s": 0.71,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "화분 치워줘",
+      "ok": true,
+      "command": {
+        "type": "remove",
+        "object_id": "plant_01"
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"remove\", \"object_id\": \"plant_01\"}",
+      "error_code": null,
+      "call_s": 1.23,
+      "total_s": 1.23,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 두 배로 키워줘",
+      "ok": true,
+      "command": {
+        "type": "scale",
+        "object_id": "chair_01",
+        "factor": 2.0
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"scale\", \"object_id\": \"chair_01\", \"factor\": 2.0}",
+      "error_code": null,
+      "call_s": 1.68,
+      "total_s": 1.68,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 오른쪽 벽에 붙여줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          1.735,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [1.735, 0.0, 0.0]}",
+      "error_code": null,
+      "call_s": 1.25,
+      "total_s": 1.25,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 방 밖으로 5미터 빼줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "chair_01",
+        "axis": "z",
+        "amount_m": 5.0
+      },
+      "verdict": "거부 OUT_OF_ROOM",
+      "info": "{\"type\": \"translate\", \"object_id\": \"chair_01\", \"axis\": \"z\", \"amount_m\": 5.0}",
+      "error_code": null,
+      "call_s": 0.8,
+      "total_s": 0.8,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "책상을 창가로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "desk_01",
+        "position": [
+          0.0,
+          0.0,
+          2.5
+        ]
+      },
+      "verdict": "거부 UNKNOWN_OBJECT",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"desk_01\", \"position\": [0.0, 0.0, 2.5]}",
+      "error_code": null,
+      "call_s": 1.16,
+      "total_s": 1.16,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    },
+    {
+      "utt": "의자를 창가로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          -2.0,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "거부 OUT_OF_ROOM",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [-2.0, 0.0, 0.0]}",
+      "error_code": null,
+      "call_s": 1.12,
+      "total_s": 1.12,
+      "server_retries": 0,
+      "server_wait_s": 0.0
+    }
+  ]
+}

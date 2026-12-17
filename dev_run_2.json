@@ -1,0 +1,276 @@
+{
+  "gemini-3.8-flash / thinking=low / temperature=default": [
+    {
+      "utt": "의자를 오른쪽으로 50센티 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "chair_01",
+        "axis": "x",
+        "amount_m": 0.5
+      },
+      "verdict": "통과",
+      "call_s": 1.65,
+      "server_retries": 2
+    },
+    {
+      "utt": "화분을 왼쪽으로 조금 밀어줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "plant_01",
+        "axis": "x",
+        "amount_m": -0.5
+      },
+      "verdict": "통과",
+      "call_s": 7.23,
+      "server_retries": 3
+    },
+    {
+      "utt": "의자를 시계 방향으로 90도 돌려줘",
+      "ok": true,
+      "command": {
+        "type": "rotate",
+        "object_id": "chair_01",
+        "degrees": -90.0
+      },
+      "verdict": "통과",
+      "call_s": 3.64,
+      "server_retries": 3
+    },
+    {
+      "utt": "화분을 의자 옆에 놓아줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "plant_01",
+        "position": [
+          -0.2,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "통과",
+      "call_s": 3.19,
+      "server_retries": 0
+    },
+    {
+      "utt": "의자를 화분 앞으로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          0.7,
+          0.0,
+          -0.11
+        ]
+      },
+      "verdict": "통과",
+      "call_s": 9.98,
+      "server_retries": 0
+    },
+    {
+      "utt": "화분 치워줘",
+      "ok": true,
+      "command": {
+        "type": "remove",
+        "object_id": "plant_01"
+      },
+      "verdict": "통과",
+      "call_s": 4.8,
+      "server_retries": 0
+    },
+    {
+      "utt": "의자를 두 배로 키워줘",
+      "ok": true,
+      "command": {
+        "type": "scale",
+        "object_id": "chair_01",
+        "factor": 2.0
+      },
+      "verdict": "통과",
+      "call_s": 2.15,
+      "server_retries": 0
+    },
+    {
+      "utt": "의자를 오른쪽 벽에 붙여줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          1.735,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "통과",
+      "call_s": 4.65,
+      "server_retries": 3
+    },
+    {
+      "utt": "의자를 방 밖으로 5미터 빼줘",
+      "ok": false,
+      "command": null,
+      "verdict": "실패 BACKEND_ERROR",
+      "info": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exc",
+      "error_code": "BACKEND_ERROR",
+      "call_s": null,
+      "server_retries": 0
+    },
+    {
+      "utt": "책상을 창가로 옮겨줘",
+      "ok": false,
+      "command": null,
+      "verdict": "실패 BACKEND_ERROR",
+      "info": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exc",
+      "error_code": "BACKEND_ERROR",
+      "call_s": null,
+      "server_retries": 0
+    }
+  ],
+  "gemini-4-hydrogen / thinking=low / temperature=default": [
+    {
+      "utt": "의자를 오른쪽으로 50센티 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "chair_01",
+        "axis": "x",
+        "amount_m": 0.5
+      },
+      "verdict": "통과",
+      "call_s": 128.07,
+      "server_retries": 0
+    },
+    {
+      "utt": "화분을 왼쪽으로 조금 밀어줘",
+      "ok": true,
+      "command": {
+        "type": "translate",
+        "object_id": "plant_01",
+        "axis": "x",
+        "amount_m": -0.5
+      },
+      "verdict": "통과",
+      "call_s": 145.04,
+      "server_retries": 0
+    },
+    {
+      "utt": "의자를 시계 방향으로 90도 돌려줘",
+      "ok": true,
+      "command": {
+        "type": "rotate",
+        "object_id": "chair_01",
+        "degrees": -90.0
+      },
+      "verdict": "통과",
+      "call_s": 196.11,
+      "server_retries": 0
+    },
+    {
+      "utt": "화분을 의자 옆에 놓아줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "plant_01",
+        "position": [
+          -0.2,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "통과",
+      "call_s": 105.86,
+      "server_retries": 0
+    },
+    {
+      "utt": "의자를 화분 앞으로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          0.7,
+          0.0,
+          -0.2
+        ]
+      },
+      "verdict": "통과",
+      "call_s": 167.5,
+      "server_retries": 1
+    },
+    {
+      "utt": "화분 치워줘",
+      "ok": true,
+      "command": {
+        "type": "remove",
+        "object_id": "plant_01"
+      },
+      "verdict": "통과",
+      "call_s": 115.14,
+      "server_retries": 0
+    },
+    {
+      "utt": "의자를 두 배로 키워줘",
+      "ok": true,
+      "command": {
+        "type": "scale",
+        "object_id": "chair_01",
+        "factor": 2.0
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"scale\", \"object_id\": \"chair_01\", \"factor\": 2.0}",
+      "error_code": null,
+      "call_s": 5.04,
+      "server_retries": 0
+    },
+    {
+      "utt": "의자를 오른쪽 벽에 붙여줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "chair_01",
+        "position": [
+          1.735,
+          0.0,
+          0.0
+        ]
+      },
+      "verdict": "통과",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [1.735, 0.0, 0.0]}",
+      "error_code": null,
+      "call_s": 117.2,
+      "server_retries": 1
+    },
+    {
+      "utt": "의자를 방 밖으로 5미터 빼줘",
+      "ok": false,
+      "command": null,
+      "verdict": "실패 BACKEND_ERROR",
+      "info": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exc",
+      "error_code": "BACKEND_ERROR",
+      "call_s": null,
+      "server_retries": 1
+    },
+    {
+      "utt": "책상을 창가로 옮겨줘",
+      "ok": true,
+      "command": {
+        "type": "move_to",
+        "object_id": "책상",
+        "position": [
+          0.0,
+          0.0,
+          2.0
+        ]
+      },
+      "verdict": "거부 UNKNOWN_OBJECT",
+      "info": "{\"type\": \"move_to\", \"object_id\": \"책상\", \"position\": [0.0, 0.0, 2.0]}",
+      "error_code": null,
+      "call_s": 26.46,
+      "server_retries": 0
+    }
+  ]
+}

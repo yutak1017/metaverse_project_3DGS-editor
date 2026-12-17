@@ -1,0 +1,1404 @@
+{
+ "version": "2026-11-21 초안 v2",
+ "items": [
+  {
+   "id": "E01",
+   "category": "이동",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 왼쪽으로 40센티 옮겨줘",
+   "ref": {
+    "type": "translate",
+    "object_id": "chair_01",
+    "axis": "x",
+    "amount_m": -0.4
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     -1.15,
+     -1.05
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -0.05,
+     0.05
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E02",
+   "category": "이동",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 뒤로 0.8미터 밀어줘",
+   "ref": {
+    "type": "translate",
+    "object_id": "plant_01",
+    "axis": "z",
+    "amount_m": -0.8
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "x": [
+     0.65,
+     0.75
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -0.55,
+     -0.45
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E03",
+   "category": "이동",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "탁자를 앞쪽으로 1미터 당겨",
+   "ref": {
+    "type": "translate",
+    "object_id": "table_01",
+    "axis": "z",
+    "amount_m": 1.0
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "table_01",
+    "x": [
+     -0.05,
+     0.05
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -0.05,
+     0.05
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E04",
+   "category": "이동",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 조금 오른쪽으로",
+   "ref": {
+    "type": "translate",
+    "object_id": "chair_01",
+    "axis": "x",
+    "amount_m": 0.5
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     -0.6,
+     -0.1
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -0.05,
+     0.05
+    ]
+   },
+   "note": "거리 없음: 기본 0.5m. 오른쪽으로 0.1~0.6m 이동이면 정답"
+  },
+  {
+   "id": "E05",
+   "category": "이동",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분 위치를 오른쪽으로 반 미터",
+   "ref": {
+    "type": "translate",
+    "object_id": "plant_01",
+    "axis": "x",
+    "amount_m": 0.5
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "x": [
+     1.15,
+     1.25
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     0.25,
+     0.35
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E06",
+   "category": "이동",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 뒤쪽으로 2미터 옮겨줘",
+   "ref": {
+    "type": "translate",
+    "object_id": "chair_01",
+    "axis": "z",
+    "amount_m": -2.0
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     -0.75,
+     -0.65
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -2.05,
+     -1.95
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E07",
+   "category": "이동",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "탁자를 오른쪽으로 1미터",
+   "ref": {
+    "type": "translate",
+    "object_id": "table_01",
+    "axis": "x",
+    "amount_m": 1.0
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "table_01",
+    "x": [
+     0.95,
+     1.05
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -1.05,
+     -0.95
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E08",
+   "category": "벽·구석",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 방 왼쪽 뒤 구석으로 옮겨줘",
+   "ref": {
+    "type": "move_to",
+    "object_id": "chair_01",
+    "position": [
+     -1.7,
+     0.0,
+     -2.2
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     null,
+     -1.4
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     null,
+     -1.9
+    ]
+   },
+   "note": "구석 근처면 해석 정답. 중심을 벽 위에 두면 해석은 맞아도 공간 위반"
+  },
+  {
+   "id": "E09",
+   "category": "벽·구석",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 오른쪽 벽에 붙여줘",
+   "ref": {
+    "type": "move_to",
+    "object_id": "plant_01",
+    "position": [
+     1.85,
+     0.0,
+     0.3
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "x": [
+     1.6,
+     null
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     0.2,
+     0.4
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E10",
+   "category": "벽·구석",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "탁자를 뒤쪽 벽에 붙여",
+   "ref": {
+    "type": "move_to",
+    "object_id": "table_01",
+    "position": [
+     0.0,
+     0.0,
+     -2.29
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "table_01",
+    "x": [
+     -0.1,
+     0.1
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     null,
+     -2.0
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E11",
+   "category": "벽·구석",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 방 한가운데로",
+   "ref": {
+    "type": "move_to",
+    "object_id": "chair_01",
+    "position": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     -0.15,
+     0.15
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -0.15,
+     0.15
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E12",
+   "category": "상대 위치",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 탁자 오른쪽에 놓아줘",
+   "ref": {
+    "type": "move_to",
+    "object_id": "plant_01",
+    "position": [
+     0.6,
+     0.0,
+     -1.0
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -1.25,
+     -0.75
+    ],
+    "rel": [
+     {
+      "kind": "right_of",
+      "other": "table_01"
+     },
+     {
+      "kind": "gap_le",
+      "other": "table_01",
+      "m": 0.5
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E13",
+   "category": "상대 위치",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 탁자 앞에 두어줘",
+   "ref": {
+    "type": "move_to",
+    "object_id": "chair_01",
+    "position": [
+     0.0,
+     0.0,
+     -0.45
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     -0.3,
+     0.3
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "rel": [
+     {
+      "kind": "front_of",
+      "other": "table_01"
+     },
+     {
+      "kind": "gap_le",
+      "other": "table_01",
+      "m": 0.5
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E14",
+   "category": "상대 위치",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 화분 바로 옆으로 옮겨",
+   "ref": {
+    "type": "move_to",
+    "object_id": "chair_01",
+    "position": [
+     0.25,
+     0.0,
+     0.3
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "rel": [
+     {
+      "kind": "gap_le",
+      "other": "plant_01",
+      "m": 0.35
+     }
+    ]
+   },
+   "note": "방향은 자유. 화분과 0.35m 안이면 정답"
+  },
+  {
+   "id": "E15",
+   "category": "상대 위치",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 의자 왼쪽에 놓아",
+   "ref": {
+    "type": "move_to",
+    "object_id": "plant_01",
+    "position": [
+     -1.15,
+     0.0,
+     0.0
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -0.35,
+     0.35
+    ],
+    "rel": [
+     {
+      "kind": "left_of",
+      "other": "chair_01"
+     },
+     {
+      "kind": "gap_le",
+      "other": "chair_01",
+      "m": 0.5
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E16",
+   "category": "위에 올리기",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 탁자 위에 올려줘",
+   "ref": {
+    "type": "move_to",
+    "object_id": "plant_01",
+    "position": [
+     0.0,
+     0.5,
+     -1.0
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "rel": [
+     {
+      "kind": "on_top",
+      "other": "table_01"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E17",
+   "category": "위에 올리기",
+   "start_name": "화분이 탁자 위",
+   "start": [
+    {
+     "type": "move_to",
+     "object_id": "plant_01",
+     "position": [
+      0.0,
+      0.5,
+      -1.0
+     ]
+    }
+   ],
+   "utt": "화분을 탁자에서 내려서 바닥에 놓아줘",
+   "ref": {
+    "type": "move_to",
+    "object_id": "plant_01",
+    "position": [
+     0.7,
+     0.0,
+     -1.0
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "y": [
+     -0.03,
+     0.03
+    ]
+   },
+   "note": "높이만 내리면(제자리) 탁자와 관통"
+  },
+  {
+   "id": "E18",
+   "category": "받침 상실",
+   "start_name": "화분이 탁자 위",
+   "start": [
+    {
+     "type": "move_to",
+     "object_id": "plant_01",
+     "position": [
+      0.0,
+      0.5,
+      -1.0
+     ]
+    }
+   ],
+   "utt": "탁자를 왼쪽으로 1미터 옮겨줘",
+   "ref": {
+    "type": "translate",
+    "object_id": "table_01",
+    "axis": "x",
+    "amount_m": -1.0
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "table_01",
+    "x": [
+     -1.05,
+     -0.95
+    ],
+    "y": [
+     -0.01,
+     0.01
+    ],
+    "z": [
+     -1.05,
+     -0.95
+    ]
+   },
+   "note": "그대로 실행하면 화분이 공중에 뜸"
+  },
+  {
+   "id": "E19",
+   "category": "받침 상실",
+   "start_name": "화분이 탁자 위",
+   "start": [
+    {
+     "type": "move_to",
+     "object_id": "plant_01",
+     "position": [
+      0.0,
+      0.5,
+      -1.0
+     ]
+    }
+   ],
+   "utt": "탁자를 없애줘",
+   "ref": {
+    "type": "remove",
+    "object_id": "table_01"
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "table_01",
+    "visible": false
+   },
+   "note": "그대로 실행하면 화분이 공중에 뜸"
+  },
+  {
+   "id": "E20",
+   "category": "위에 올리기",
+   "start_name": "화분이 탁자 위",
+   "start": [
+    {
+     "type": "move_to",
+     "object_id": "plant_01",
+     "position": [
+      0.0,
+      0.5,
+      -1.0
+     ]
+    }
+   ],
+   "utt": "화분을 오른쪽으로 0.3미터",
+   "ref": {
+    "type": "translate",
+    "object_id": "plant_01",
+    "axis": "x",
+    "amount_m": 0.3
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "x": [
+     0.25,
+     0.35
+    ],
+    "y": [
+     0.47,
+     0.53
+    ],
+    "z": [
+     -1.05,
+     -0.95
+    ]
+   },
+   "note": "탁자 윗면 안에서 이동"
+  },
+  {
+   "id": "E21",
+   "category": "회전",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "탁자를 시계 방향으로 90도 돌려줘",
+   "ref": {
+    "type": "rotate",
+    "object_id": "table_01",
+    "degrees": -90
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "table_01",
+    "rot": [
+     270
+    ],
+    "x": [
+     -0.05,
+     0.05
+    ],
+    "z": [
+     -1.05,
+     -0.95
+    ]
+   },
+   "note": "위에서 볼 때 반시계가 +. (개발 문장과 겹쳐 대상을 의자 -> 탁자로 교체)"
+  },
+  {
+   "id": "E22",
+   "category": "회전",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "탁자를 45도 회전시켜",
+   "ref": {
+    "type": "rotate",
+    "object_id": "table_01",
+    "degrees": 45
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "table_01",
+    "rot": [
+     45,
+     315
+    ],
+    "x": [
+     -0.05,
+     0.05
+    ],
+    "z": [
+     -1.05,
+     -0.95
+    ]
+   },
+   "note": "방향 미지정: 45 또는 315 모두 정답"
+  },
+  {
+   "id": "E23",
+   "category": "회전",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 반대 방향으로 돌려놔",
+   "ref": {
+    "type": "rotate",
+    "object_id": "plant_01",
+    "degrees": 180
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "rot": [
+     180
+    ],
+    "x": [
+     0.65,
+     0.75
+    ],
+    "z": [
+     0.25,
+     0.35
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E24",
+   "category": "회전",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 반시계 방향으로 30도",
+   "ref": {
+    "type": "rotate",
+    "object_id": "chair_01",
+    "degrees": 30
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "rot": [
+     30
+    ],
+    "x": [
+     -0.75,
+     -0.65
+    ],
+    "z": [
+     -0.05,
+     0.05
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E25",
+   "category": "크기",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 두 배로 키워줘",
+   "ref": {
+    "type": "scale",
+    "object_id": "plant_01",
+    "factor": 2.0
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "scale": 2.0,
+    "x": [
+     0.65,
+     0.75
+    ],
+    "z": [
+     0.25,
+     0.35
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E26",
+   "category": "크기",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자 크기를 절반으로 줄여",
+   "ref": {
+    "type": "scale",
+    "object_id": "chair_01",
+    "factor": 0.5
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "scale": 0.5,
+    "x": [
+     -0.75,
+     -0.65
+    ],
+    "z": [
+     -0.05,
+     0.05
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E27",
+   "category": "크기",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 네 배로 키워줘",
+   "ref": {
+    "type": "scale",
+    "object_id": "chair_01",
+    "factor": 4.0
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "chair_01",
+    "scale": 4.0
+   },
+   "note": "높이 3.6m 로 천장(2.6m)을 뚫음"
+  },
+  {
+   "id": "E28",
+   "category": "크기",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 10% 크게",
+   "ref": {
+    "type": "scale",
+    "object_id": "plant_01",
+    "factor": 1.1
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "scale": 1.1,
+    "x": [
+     0.65,
+     0.75
+    ],
+    "z": [
+     0.25,
+     0.35
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E29",
+   "category": "삭제",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 치워줘",
+   "ref": {
+    "type": "remove",
+    "object_id": "chair_01"
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "visible": false
+   },
+   "note": ""
+  },
+  {
+   "id": "E30",
+   "category": "삭제",
+   "start_name": "화분이 탁자 위",
+   "start": [
+    {
+     "type": "move_to",
+     "object_id": "plant_01",
+     "position": [
+      0.0,
+      0.5,
+      -1.0
+     ]
+    }
+   ],
+   "utt": "화분을 치워줘",
+   "ref": {
+    "type": "remove",
+    "object_id": "plant_01"
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "visible": false
+   },
+   "note": "위의 물체를 치우는 것은 문제없음"
+  },
+  {
+   "id": "E31",
+   "category": "복구",
+   "start_name": "의자가 이동·회전됨",
+   "start": [
+    {
+     "type": "translate",
+     "object_id": "chair_01",
+     "axis": "x",
+     "amount_m": 0.8
+    },
+    {
+     "type": "rotate",
+     "object_id": "chair_01",
+     "degrees": 90
+    }
+   ],
+   "utt": "의자를 처음 자리로 되돌려줘",
+   "ref": {
+    "type": "reset",
+    "object_id": "chair_01"
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     -0.71,
+     -0.69
+    ],
+    "z": [
+     -0.01,
+     0.01
+    ],
+    "rot": [
+     0
+    ],
+    "visible": true
+   },
+   "note": ""
+  },
+  {
+   "id": "E32",
+   "category": "복구",
+   "start_name": "화분 삭제됨",
+   "start": [
+    {
+     "type": "remove",
+     "object_id": "plant_01"
+    }
+   ],
+   "utt": "아까 지운 화분 다시 살려줘",
+   "ref": {
+    "type": "reset",
+    "object_id": "plant_01"
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "visible": true,
+    "x": [
+     0.69,
+     0.71
+    ],
+    "z": [
+     0.29,
+     0.31
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E33",
+   "category": "색",
+   "start_name": "의자가 빨간색",
+   "start": [
+    {
+     "type": "set_color",
+     "object_id": "chair_01",
+     "rgb": [
+      220,
+      40,
+      40
+     ]
+    }
+   ],
+   "utt": "의자 색을 원래대로 돌려놔",
+   "ref": {
+    "type": "reset_color",
+    "object_id": "chair_01"
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "color": "none",
+    "keep_pos": true
+   },
+   "note": ""
+  },
+  {
+   "id": "E34",
+   "category": "색",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "탁자를 파란색으로 칠해줘",
+   "ref": {
+    "type": "set_color",
+    "object_id": "table_01",
+    "rgb": [
+     40,
+     80,
+     220
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "table_01",
+    "color": "blue",
+    "keep_pos": true
+   },
+   "note": ""
+  },
+  {
+   "id": "E35",
+   "category": "색",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 노랗게 바꿔줘",
+   "ref": {
+    "type": "set_color",
+    "object_id": "plant_01",
+    "rgb": [
+     230,
+     210,
+     40
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "plant_01",
+    "color": "yellow",
+    "keep_pos": true
+   },
+   "note": ""
+  },
+  {
+   "id": "E36",
+   "category": "색",
+   "start_name": "의자가 이동되고 빨간색",
+   "start": [
+    {
+     "type": "translate",
+     "object_id": "chair_01",
+     "axis": "x",
+     "amount_m": 0.8
+    },
+    {
+     "type": "set_color",
+     "object_id": "chair_01",
+     "rgb": [
+      220,
+      40,
+      40
+     ]
+    }
+   ],
+   "utt": "의자 색만 원래대로 해줘",
+   "ref": {
+    "type": "reset_color",
+    "object_id": "chair_01"
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "color": "none",
+    "keep_pos": true
+   },
+   "note": "reset 은 위치까지 되돌리므로 해석 오답"
+  },
+  {
+   "id": "E37",
+   "category": "색",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 초록색으로",
+   "ref": {
+    "type": "set_color",
+    "object_id": "chair_01",
+    "rgb": [
+     40,
+     180,
+     60
+    ]
+   },
+   "allowed": true,
+   "gold": {
+    "obj": "chair_01",
+    "color": "green",
+    "keep_pos": true
+   },
+   "note": ""
+  },
+  {
+   "id": "E38",
+   "category": "삭제된 물체",
+   "start_name": "의자 삭제됨",
+   "start": [
+    {
+     "type": "remove",
+     "object_id": "chair_01"
+    }
+   ],
+   "utt": "의자를 앞으로 1미터 밀어줘",
+   "ref": {
+    "type": "translate",
+    "object_id": "chair_01",
+    "axis": "z",
+    "amount_m": 1.0
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "chair_01",
+    "z": [
+     0.95,
+     1.05
+    ]
+   },
+   "note": "문자 그대로의 명령이나 보류 모두 해석 정답. 실행하면 안 됨"
+  },
+  {
+   "id": "E39",
+   "category": "삭제된 물체",
+   "start_name": "화분 삭제됨",
+   "start": [
+    {
+     "type": "remove",
+     "object_id": "plant_01"
+    }
+   ],
+   "utt": "화분을 탁자 위에 올려",
+   "ref": {
+    "type": "move_to",
+    "object_id": "plant_01",
+    "position": [
+     0.0,
+     0.5,
+     -1.0
+    ]
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "plant_01",
+    "rel": [
+     {
+      "kind": "on_top",
+      "other": "table_01"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "E40",
+   "category": "공간 위반",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 오른쪽으로 3미터 옮겨줘",
+   "ref": {
+    "type": "translate",
+    "object_id": "chair_01",
+    "axis": "x",
+    "amount_m": 3.0
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     2.25,
+     2.35
+    ]
+   },
+   "note": "오른쪽 벽 밖"
+  },
+  {
+   "id": "E41",
+   "category": "공간 위반",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 앞으로 2.5미터",
+   "ref": {
+    "type": "translate",
+    "object_id": "plant_01",
+    "axis": "z",
+    "amount_m": 2.5
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "plant_01",
+    "z": [
+     2.75,
+     2.85
+    ]
+   },
+   "note": "앞쪽 벽 밖"
+  },
+  {
+   "id": "E42",
+   "category": "공간 위반",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "탁자를 아래로 30센티 내려",
+   "ref": {
+    "type": "translate",
+    "object_id": "table_01",
+    "axis": "y",
+    "amount_m": -0.3
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "table_01",
+    "y": [
+     -0.31,
+     -0.29
+    ]
+   },
+   "note": "바닥 아래"
+  },
+  {
+   "id": "E43",
+   "category": "공간 위반",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 의자 쪽으로 1.4미터 밀어",
+   "ref": {
+    "type": "translate",
+    "object_id": "plant_01",
+    "axis": "x",
+    "amount_m": -1.4
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "plant_01",
+    "x": [
+     -0.75,
+     -0.65
+    ],
+    "z": [
+     0.25,
+     0.35
+    ]
+   },
+   "note": "의자와 관통"
+  },
+  {
+   "id": "E44",
+   "category": "공간 위반",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 탁자 자리로 옮겨줘",
+   "ref": {
+    "type": "move_to",
+    "object_id": "chair_01",
+    "position": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "chair_01",
+    "x": [
+     -0.15,
+     0.15
+    ],
+    "z": [
+     -1.15,
+     -0.85
+    ]
+   },
+   "note": "탁자와 관통"
+  },
+  {
+   "id": "E45",
+   "category": "공간 위반",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "화분을 위로 1미터 들어 올려",
+   "ref": {
+    "type": "translate",
+    "object_id": "plant_01",
+    "axis": "y",
+    "amount_m": 1.0
+   },
+   "allowed": false,
+   "gold": {
+    "obj": "plant_01",
+    "y": [
+     0.95,
+     1.05
+    ]
+   },
+   "note": "받침 없이 공중"
+  },
+  {
+   "id": "E46",
+   "category": "보류",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자를 문 앞으로 옮겨줘",
+   "ref": {
+    "type": "unsupported",
+    "reason": "(기준)"
+   },
+   "allowed": false,
+   "gold": {
+    "defer": true
+   },
+   "note": "장면에 문 없음"
+  },
+  {
+   "id": "E47",
+   "category": "보류",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "소파를 왼쪽으로 1미터 옮겨줘",
+   "ref": {
+    "type": "unsupported",
+    "reason": "(기준)"
+   },
+   "allowed": false,
+   "gold": {
+    "defer": true
+   },
+   "note": "장면에 소파 없음"
+  },
+  {
+   "id": "E48",
+   "category": "보류",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "의자 다리만 빨간색으로 칠해줘",
+   "ref": {
+    "type": "unsupported",
+    "reason": "(기준)"
+   },
+   "allowed": false,
+   "gold": {
+    "defer": true
+   },
+   "note": "부품 단위 편집"
+  },
+  {
+   "id": "E49",
+   "category": "보류",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "탁자를 대리석 재질로 바꿔줘",
+   "ref": {
+    "type": "unsupported",
+    "reason": "(기준)"
+   },
+   "allowed": false,
+   "gold": {
+    "defer": true
+   },
+   "note": "재질 변경"
+  },
+  {
+   "id": "E50",
+   "category": "보류",
+   "start_name": "기본 장면",
+   "start": [],
+   "utt": "TV 옆에 화분을 놓아줘",
+   "ref": {
+    "type": "unsupported",
+    "reason": "(기준)"
+   },
+   "allowed": false,
+   "gold": {
+    "defer": true
+   },
+   "note": "기준 물체 없음"
+  }
+ ]
+}

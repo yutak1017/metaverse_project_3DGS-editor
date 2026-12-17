@@ -1,0 +1,90 @@
+{
+  "room": {
+    "width": 4.0,
+    "depth": 5.0,
+    "height": 2.6
+  },
+  "assets": [
+    {
+      "id": "chair_01",
+      "name": "의자",
+      "file": "chair.ply",
+      "dims_m": [
+        0.53,
+        0.9,
+        0.55
+      ],
+      "position": [
+        -0.7,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "aabb_lo": [
+        -0.965,
+        0.0,
+        -0.275
+      ],
+      "aabb_hi": [
+        -0.435,
+        0.9,
+        0.275
+      ],
+      "gaussians": 265792
+    },
+    {
+      "id": "plant_01",
+      "name": "화분",
+      "file": "flower.ply",
+      "dims_m": [
+        0.283,
+        0.4,
+        0.266
+      ],
+      "position": [
+        0.7,
+        0.0,
+        0.3
+      ],
+      "rotation_y": 0.0,
+      "aabb_lo": [
+        0.558,
+        0.0,
+        0.167
+      ],
+      "aabb_hi": [
+        0.842,
+        0.4,
+        0.433
+      ],
+      "gaussians": 329344
+    },
+    {
+      "id": "table_01",
+      "name": "탁자",
+      "file": "table.ply",
+      "dims_m": [
+        0.821,
+        0.5,
+        0.411
+      ],
+      "position": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "rotation_y": 0.0,
+      "aabb_lo": [
+        -0.41,
+        -0.0,
+        -1.206
+      ],
+      "aabb_hi": [
+        0.41,
+        0.5,
+        -0.794
+      ],
+      "gaussians": 306112
+    }
+  ]
+}

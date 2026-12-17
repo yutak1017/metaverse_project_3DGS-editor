@@ -1,0 +1,152 @@
+[
+  {
+    "utt": "의자를 오른쪽으로 50센티 옮겨줘",
+    "raw": "{\"type\": \"translate\", \"object_id\": \"chair_01\", \"axis\": \"x\", \"amount_m\": 0.5}",
+    "ok": true,
+    "attempts": 1,
+    "ms": 77687,
+    "command": {
+      "type": "translate",
+      "object_id": "chair_01",
+      "axis": "x",
+      "amount_m": 0.5
+    },
+    "allowed": true,
+    "codes": []
+  },
+  {
+    "utt": "화분을 왼쪽으로 조금 밀어줘",
+    "raw": "",
+    "ok": false,
+    "attempts": 1,
+    "ms": 2790,
+    "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "utt": "의자를 시계 방향으로 90도 돌려줘",
+    "raw": "{\"type\": \"rotate\", \"object_id\": \"chair_01\", \"degrees\": -90}",
+    "ok": true,
+    "attempts": 1,
+    "ms": 143902,
+    "command": {
+      "type": "rotate",
+      "object_id": "chair_01",
+      "degrees": -90.0
+    },
+    "allowed": true,
+    "codes": []
+  },
+  {
+    "utt": "화분을 의자 옆에 놓아줘",
+    "raw": "{\n  \"type\": \"move_to\",\n  \"object_id\": \"plant_01\",\n  \"position\": [-0.15, 0, 0]\n}",
+    "ok": true,
+    "attempts": 1,
+    "ms": 201741,
+    "command": {
+      "type": "move_to",
+      "object_id": "plant_01",
+      "position": [
+        -0.15,
+        0.0,
+        0.0
+      ]
+    },
+    "allowed": true,
+    "codes": []
+  },
+  {
+    "utt": "의자를 화분 앞으로 옮겨줘",
+    "raw": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [0.7, 0, -0.3]}",
+    "ok": true,
+    "attempts": 1,
+    "ms": 109125,
+    "command": {
+      "type": "move_to",
+      "object_id": "chair_01",
+      "position": [
+        0.7,
+        0.0,
+        -0.3
+      ]
+    },
+    "allowed": true,
+    "codes": []
+  },
+  {
+    "utt": "화분 치워줘",
+    "raw": "",
+    "ok": false,
+    "attempts": 1,
+    "ms": 8003,
+    "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "utt": "의자를 두 배로 키워줘",
+    "raw": "{\"type\": \"scale\", \"object_id\": \"chair_01\", \"factor\": 2.0}",
+    "ok": true,
+    "attempts": 1,
+    "ms": 79439,
+    "command": {
+      "type": "scale",
+      "object_id": "chair_01",
+      "factor": 2.0
+    },
+    "allowed": true,
+    "codes": []
+  },
+  {
+    "utt": "의자를 오른쪽 벽에 붙여줘",
+    "raw": "{\"type\": \"move_to\", \"object_id\": \"chair_01\", \"position\": [1.735, 0, 0]}",
+    "ok": true,
+    "attempts": 1,
+    "ms": 90950,
+    "command": {
+      "type": "move_to",
+      "object_id": "chair_01",
+      "position": [
+        1.735,
+        0.0,
+        0.0
+      ]
+    },
+    "allowed": true,
+    "codes": []
+  },
+  {
+    "utt": "의자를 방 밖으로 5미터 빼줘",
+    "raw": "{\"type\": \"translate\", \"object_id\": \"chair_01\", \"axis\": \"x\", \"amount_m\": -5}",
+    "ok": true,
+    "attempts": 1,
+    "ms": 108448,
+    "command": {
+      "type": "translate",
+      "object_id": "chair_01",
+      "axis": "x",
+      "amount_m": -5.0
+    },
+    "allowed": false,
+    "codes": [
+      "OUT_OF_ROOM"
+    ]
+  },
+  {
+    "utt": "책상을 창가로 옮겨줘",
+    "raw": "{\"type\": \"move_to\", \"object_id\": \"책상\", \"position\": [0, 0, 2.0]}",
+    "ok": true,
+    "attempts": 1,
+    "ms": 192545,
+    "command": {
+      "type": "move_to",
+      "object_id": "책상",
+      "position": [
+        0.0,
+        0.0,
+        2.0
+      ]
+    },
+    "allowed": false,
+    "codes": [
+      "UNKNOWN_OBJECT"
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "case": "이동 translate x +0.5",
+    "object": "chair_01",
+    "command": {
+      "type": "translate",
+      "object_id": "chair_01",
+      "axis": "x",
+      "amount_m": 0.5
+    },
+    "want": [
+      -0.2,
+      0.0,
+      0.0
+    ],
+    "got": [
+      -0.2,
+      0.0,
+      -0.0
+    ],
+    "err_xz_m": 1.6118070788006037e-09,
+    "err_y_m": 1.2218952171361326e-08
+  },
+  {
+    "case": "이동 move_to (0.5, 0, -0.3)",
+    "object": "plant_01",
+    "command": {
+      "type": "move_to",
+      "object_id": "plant_01",
+      "position": [
+        0.5,
+        0.0,
+        -0.3
+      ]
+    },
+    "want": [
+      0.5,
+      0.0,
+      -0.3
+    ],
+    "got": [
+      0.5,
+      0.0,
+      -0.3
+    ],
+    "err_xz_m": 8.503133231443744e-09,
+    "err_y_m": 1.4901161196883422e-10
+  },
+  {
+    "case": "회전 -90도",
+    "object": "chair_01",
+    "command": {
+      "type": "rotate",
+      "object_id": "chair_01",
+      "degrees": -90
+    },
+    "want_deg": -90.0,
+    "got_deg": -90.0,
+    "err_deg": 0.0,
+    "center_drift_m": 5.811452940668744e-09
+  },
+  {
+    "case": "회전 +45도",
+    "object": "chair_01",
+    "command": {
+      "type": "rotate",
+      "object_id": "chair_01",
+      "degrees": 45
+    },
+    "want_deg": 45.0,
+    "got_deg": 45.0,
+    "err_deg": 0.0,
+    "center_drift_m": 0.047708800571204475
+  },
+  {
+    "case": "회전 +30도",
+    "object": "plant_01",
+    "command": {
+      "type": "rotate",
+      "object_id": "plant_01",
+      "degrees": 30
+    },
+    "want_deg": 30.0,
+    "got_deg": 30.0,
+    "err_deg": 0.0,
+    "center_drift_m": 0.008339227126039269
+  },
+  {
+    "case": "배율 x2.0",
+    "object": "chair_01",
+    "command": {
+      "type": "scale",
+      "object_id": "chair_01",
+      "factor": 2.0
+    },
+    "want": 2.0,
+    "got_whd": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "err_max": 6.407600050550855e-08,
+    "floor_y_after": 2.4437904342722652e-08
+  },
+  {
+    "case": "배율 x0.5",
+    "object": "plant_01",
+    "command": {
+      "type": "scale",
+      "object_id": "plant_01",
+      "factor": 0.5
+    },
+    "want": 0.5,
+    "got_whd": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "err_max": 9.047036825249322e-08,
+    "floor_y_after": 7.450580598441711e-11
+  }
+]

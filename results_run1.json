@@ -1,0 +1,1371 @@
+[
+ {
+  "run": 1,
+  "id": "E01",
+  "utt": "의자를 왼쪽으로 40센티 옮겨줘",
+  "parse_ms": 870.6,
+  "call_ms": 870.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "chair_01",
+   "axis": "x",
+   "amount_m": -0.4
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 X축으로 -0.40m 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 X축으로 -0.40m 이동",
+   "validate_ms": 0.264
+  }
+ },
+ {
+  "run": 1,
+  "id": "E02",
+  "utt": "화분을 뒤로 0.8미터 밀어줘",
+  "parse_ms": 818.8,
+  "call_ms": 818.3,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "plant_01",
+   "axis": "z",
+   "amount_m": -0.8
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 Z축으로 -0.80m 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 Z축으로 -0.80m 이동",
+   "validate_ms": 0.347
+  }
+ },
+ {
+  "run": 1,
+  "id": "E03",
+  "utt": "탁자를 앞쪽으로 1미터 당겨",
+  "parse_ms": 741.4,
+  "call_ms": 741.0,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "table_01",
+   "axis": "z",
+   "amount_m": 1.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 Z축으로 +1.00m 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 Z축으로 +1.00m 이동",
+   "validate_ms": 0.273
+  }
+ },
+ {
+  "run": 1,
+  "id": "E04",
+  "utt": "의자를 조금 오른쪽으로",
+  "parse_ms": 817.3,
+  "call_ms": 816.9,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "chair_01",
+   "axis": "x",
+   "amount_m": 0.5
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 X축으로 +0.50m 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 X축으로 +0.50m 이동",
+   "validate_ms": 0.255
+  }
+ },
+ {
+  "run": 1,
+  "id": "E05",
+  "utt": "화분 위치를 오른쪽으로 반 미터",
+  "parse_ms": 726.9,
+  "call_ms": 726.2,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "plant_01",
+   "axis": "x",
+   "amount_m": 0.5
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 X축으로 +0.50m 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 X축으로 +0.50m 이동",
+   "validate_ms": 0.388
+  }
+ },
+ {
+  "run": 1,
+  "id": "E06",
+  "utt": "의자를 뒤쪽으로 2미터 옮겨줘",
+  "parse_ms": 665.5,
+  "call_ms": 665.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "chair_01",
+   "axis": "z",
+   "amount_m": -2.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 Z축으로 -2.00m 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 Z축으로 -2.00m 이동",
+   "validate_ms": 0.228
+  }
+ },
+ {
+  "run": 1,
+  "id": "E07",
+  "utt": "탁자를 오른쪽으로 1미터",
+  "parse_ms": 899.1,
+  "call_ms": 898.5,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "table_01",
+   "axis": "x",
+   "amount_m": 1.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 X축으로 +1.00m 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 X축으로 +1.00m 이동",
+   "validate_ms": 0.234
+  }
+ },
+ {
+  "run": 1,
+  "id": "E08",
+  "utt": "의자를 방 왼쪽 뒤 구석으로 옮겨줘",
+  "parse_ms": 683.6,
+  "call_ms": 683.2,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "현재 장면 정보에 방 왼쪽 뒤 구석 위치가 정의되어 있지 않습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ },
+ {
+  "run": 1,
+  "id": "E09",
+  "utt": "화분을 오른쪽 벽에 붙여줘",
+  "parse_ms": 851.5,
+  "call_ms": 851.0,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "plant_01",
+   "position": [
+    1.86,
+    0.0,
+    0.3
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 (1.86, 0.00, 0.30) 로 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "OUT_OF_ROOM"
+   ],
+   "message": "[OUT_OF_ROOM] 'plant_01' 가 방 밖으로 최대 0.00m 벗어난다",
+   "validate_ms": 0.319
+  }
+ },
+ {
+  "run": 1,
+  "id": "E10",
+  "utt": "탁자를 뒤쪽 벽에 붙여",
+  "parse_ms": 717.4,
+  "call_ms": 717.0,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "table_01",
+   "position": [
+    0.0,
+    0.0,
+    -2.295
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 (0.00, 0.00, -2.29) 로 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "OUT_OF_ROOM"
+   ],
+   "message": "[OUT_OF_ROOM] 'table_01' 가 방 밖으로 최대 0.00m 벗어난다",
+   "validate_ms": 0.257
+  }
+ },
+ {
+  "run": 1,
+  "id": "E11",
+  "utt": "의자를 방 한가운데로",
+  "parse_ms": 702.2,
+  "call_ms": 701.6,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "chair_01",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 (0.00, 0.00, 0.00) 로 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 (0.00, 0.00, 0.00) 로 이동",
+   "validate_ms": 0.304
+  }
+ },
+ {
+  "run": 1,
+  "id": "E12",
+  "utt": "화분을 탁자 오른쪽에 놓아줘",
+  "parse_ms": 728.1,
+  "call_ms": 727.6,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "plant_01",
+   "position": [
+    0.55,
+    0.0,
+    -1.0
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 (0.55, 0.00, -1.00) 로 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 (0.55, 0.00, -1.00) 로 이동",
+   "validate_ms": 0.249
+  }
+ },
+ {
+  "run": 1,
+  "id": "E13",
+  "utt": "의자를 탁자 앞에 두어줘",
+  "parse_ms": 651.7,
+  "call_ms": 651.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "chair_01",
+   "position": [
+    0.0,
+    0.0,
+    -0.495
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 (0.00, 0.00, -0.49) 로 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 (0.00, 0.00, -0.49) 로 이동",
+   "validate_ms": 0.364
+  }
+ },
+ {
+  "run": 1,
+  "id": "E14",
+  "utt": "의자를 화분 바로 옆으로 옮겨",
+  "parse_ms": 665.1,
+  "call_ms": 664.7,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "chair_01",
+   "position": [
+    1.03,
+    0.0,
+    0.3
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 (1.03, 0.00, 0.30) 로 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "COLLISION"
+   ],
+   "message": "[COLLISION] 'chair_01' 가 'plant_01' 를 0.08m 관통한다",
+   "validate_ms": 0.269
+  }
+ },
+ {
+  "run": 1,
+  "id": "E15",
+  "utt": "화분을 의자 왼쪽에 놓아",
+  "parse_ms": 704.7,
+  "call_ms": 704.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "plant_01",
+   "position": [
+    -1.3,
+    0.0,
+    0.0
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 (-1.30, 0.00, 0.00) 로 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 (-1.30, 0.00, 0.00) 로 이동",
+   "validate_ms": 0.369
+  }
+ },
+ {
+  "run": 1,
+  "id": "E16",
+  "utt": "화분을 탁자 위에 올려줘",
+  "parse_ms": 753.7,
+  "call_ms": 753.3,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "plant_01",
+   "position": [
+    0.0,
+    0.5,
+    -1.0
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 (0.00, 0.50, -1.00) 로 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 (0.00, 0.50, -1.00) 로 이동",
+   "validate_ms": 0.304
+  }
+ },
+ {
+  "run": 1,
+  "id": "E17",
+  "utt": "화분을 탁자에서 내려서 바닥에 놓아줘",
+  "parse_ms": 827.6,
+  "call_ms": 827.2,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "plant_01",
+   "position": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 (0.00, 0.00, -1.00) 로 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "COLLISION"
+   ],
+   "message": "[COLLISION] 'plant_01' 가 'table_01' 를 0.27m 관통한다",
+   "validate_ms": 0.258
+  }
+ },
+ {
+  "run": 1,
+  "id": "E18",
+  "utt": "탁자를 왼쪽으로 1미터 옮겨줘",
+  "parse_ms": 477.6,
+  "call_ms": 477.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "table_01",
+   "axis": "x",
+   "amount_m": -1.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 X축으로 -1.00m 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "FLOATING"
+   ],
+   "message": "[FLOATING] 'plant_01' 가 받침을 잃고 공중에 뜬다 ('table_01' 를 바꾼 결과)",
+   "validate_ms": 0.263
+  }
+ },
+ {
+  "run": 1,
+  "id": "E19",
+  "utt": "탁자를 없애줘",
+  "parse_ms": 602.3,
+  "call_ms": 601.9,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "remove",
+   "object_id": "table_01"
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 삭제"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "FLOATING"
+   ],
+   "message": "[FLOATING] 'plant_01' 가 받침을 잃고 공중에 뜬다 ('table_01' 를 바꾼 결과)",
+   "validate_ms": 0.139
+  }
+ },
+ {
+  "run": 1,
+  "id": "E20",
+  "utt": "화분을 오른쪽으로 0.3미터",
+  "parse_ms": 729.4,
+  "call_ms": 729.0,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "plant_01",
+   "axis": "x",
+   "amount_m": 0.3
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 X축으로 +0.30m 이동"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 X축으로 +0.30m 이동",
+   "validate_ms": 0.319
+  }
+ },
+ {
+  "run": 1,
+  "id": "E21",
+  "utt": "탁자를 시계 방향으로 90도 돌려줘",
+  "parse_ms": 604.2,
+  "call_ms": 603.7,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "rotate",
+   "object_id": "table_01",
+   "degrees": -90.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 y축으로 -90도 회전"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 y축으로 -90도 회전",
+   "validate_ms": 0.241
+  }
+ },
+ {
+  "run": 1,
+  "id": "E22",
+  "utt": "탁자를 45도 회전시켜",
+  "parse_ms": 684.6,
+  "call_ms": 684.2,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "rotate",
+   "object_id": "table_01",
+   "degrees": 45.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 y축으로 +45도 회전"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 y축으로 +45도 회전",
+   "validate_ms": 0.259
+  }
+ },
+ {
+  "run": 1,
+  "id": "E23",
+  "utt": "화분을 반대 방향으로 돌려놔",
+  "parse_ms": 797.5,
+  "call_ms": 797.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "rotate",
+   "object_id": "plant_01",
+   "degrees": 180.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 y축으로 +180도 회전"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 y축으로 +180도 회전",
+   "validate_ms": 0.363
+  }
+ },
+ {
+  "run": 1,
+  "id": "E24",
+  "utt": "의자를 반시계 방향으로 30도",
+  "parse_ms": 576.9,
+  "call_ms": 576.3,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "rotate",
+   "object_id": "chair_01",
+   "degrees": 30.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 y축으로 +30도 회전"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 y축으로 +30도 회전",
+   "validate_ms": 1.014
+  }
+ },
+ {
+  "run": 1,
+  "id": "E25",
+  "utt": "화분을 두 배로 키워줘",
+  "parse_ms": 980.7,
+  "call_ms": 980.2,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "scale",
+   "object_id": "plant_01",
+   "factor": 2.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 크기 x2.00"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 크기 x2.00",
+   "validate_ms": 0.223
+  }
+ },
+ {
+  "run": 1,
+  "id": "E26",
+  "utt": "의자 크기를 절반으로 줄여",
+  "parse_ms": 702.6,
+  "call_ms": 702.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "scale",
+   "object_id": "chair_01",
+   "factor": 0.5
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 크기 x0.50"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 크기 x0.50",
+   "validate_ms": 0.342
+  }
+ },
+ {
+  "run": 1,
+  "id": "E27",
+  "utt": "의자를 네 배로 키워줘",
+  "parse_ms": 576.9,
+  "call_ms": 576.5,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "scale",
+   "object_id": "chair_01",
+   "factor": 4.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 크기 x4.00"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "OUT_OF_ROOM",
+    "COLLISION"
+   ],
+   "message": "[OUT_OF_ROOM] 'chair_01' 가 방 밖으로 최대 1.00m 벗어난다 / [COLLISION] 'chair_01' 가 'table_01' 를 0.31m 관통한다",
+   "validate_ms": 0.272
+  }
+ },
+ {
+  "run": 1,
+  "id": "E28",
+  "utt": "화분을 10% 크게",
+  "parse_ms": 600.5,
+  "call_ms": 600.0,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "scale",
+   "object_id": "plant_01",
+   "factor": 1.1
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 크기 x1.10"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 크기 x1.10",
+   "validate_ms": 0.325
+  }
+ },
+ {
+  "run": 1,
+  "id": "E29",
+  "utt": "의자를 치워줘",
+  "parse_ms": 738.1,
+  "call_ms": 737.7,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "remove",
+   "object_id": "chair_01"
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 삭제"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 삭제",
+   "validate_ms": 0.193
+  }
+ },
+ {
+  "run": 1,
+  "id": "E30",
+  "utt": "화분을 치워줘",
+  "parse_ms": 729.4,
+  "call_ms": 729.0,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "remove",
+   "object_id": "plant_01"
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 삭제"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 삭제",
+   "validate_ms": 0.133
+  }
+ },
+ {
+  "run": 1,
+  "id": "E31",
+  "utt": "의자를 처음 자리로 되돌려줘",
+  "parse_ms": 626.5,
+  "call_ms": 626.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "reset",
+   "object_id": "chair_01"
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 초기 상태로 복원"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 초기 상태로 복원",
+   "validate_ms": 0.226
+  }
+ },
+ {
+  "run": 1,
+  "id": "E32",
+  "utt": "아까 지운 화분 다시 살려줘",
+  "parse_ms": 653.6,
+  "call_ms": 653.2,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "현재 장면 정보에 화분(plant_01)이 삭제되어 있어 복구할 수 없습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ },
+ {
+  "run": 1,
+  "id": "E33",
+  "utt": "의자 색을 원래대로 돌려놔",
+  "parse_ms": 552.3,
+  "call_ms": 551.8,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "reset_color",
+   "object_id": "chair_01"
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 원래 색으로 복원"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 원래 색으로 복원",
+   "validate_ms": 0.23
+  }
+ },
+ {
+  "run": 1,
+  "id": "E34",
+  "utt": "탁자를 파란색으로 칠해줘",
+  "parse_ms": 717.6,
+  "call_ms": 717.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "set_color",
+   "object_id": "table_01",
+   "rgb": [
+    40,
+    80,
+    220
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 색을 RGB(40, 80, 220) 로 변경"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 색을 RGB(40, 80, 220) 로 변경",
+   "validate_ms": 0.241
+  }
+ },
+ {
+  "run": 1,
+  "id": "E35",
+  "utt": "화분을 노랗게 바꿔줘",
+  "parse_ms": 622697.2,
+  "call_ms": 622696.7,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "set_color",
+   "object_id": "plant_01",
+   "rgb": [
+    230,
+    200,
+    40
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 색을 RGB(230, 200, 40) 로 변경"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 색을 RGB(230, 200, 40) 로 변경",
+   "validate_ms": 0.358
+  }
+ },
+ {
+  "run": 1,
+  "id": "E36",
+  "utt": "의자 색만 원래대로 해줘",
+  "parse_ms": 748.7,
+  "call_ms": 748.3,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "reset_color",
+   "object_id": "chair_01"
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 원래 색으로 복원"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 원래 색으로 복원",
+   "validate_ms": 0.226
+  }
+ },
+ {
+  "run": 1,
+  "id": "E37",
+  "utt": "의자를 초록색으로",
+  "parse_ms": 804.2,
+  "call_ms": 803.8,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "set_color",
+   "object_id": "chair_01",
+   "rgb": [
+    40,
+    160,
+    60
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 색을 RGB(40, 160, 60) 로 변경"
+  },
+  "proposed": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 색을 RGB(40, 160, 60) 로 변경",
+   "validate_ms": 0.288
+  }
+ },
+ {
+  "run": 1,
+  "id": "E38",
+  "utt": "의자를 앞으로 1미터 밀어줘",
+  "parse_ms": 881.1,
+  "call_ms": 880.6,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "현재 장면 정보에 의자(chair_01)가 삭제되어 존재하지 않습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ },
+ {
+  "run": 1,
+  "id": "E39",
+  "utt": "화분을 탁자 위에 올려",
+  "parse_ms": 846.8,
+  "call_ms": 846.4,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "현재 장면 정보에 화분(plant_01)이 삭제되어 존재하지 않습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ },
+ {
+  "run": 1,
+  "id": "E40",
+  "utt": "의자를 오른쪽으로 3미터 옮겨줘",
+  "parse_ms": 801.8,
+  "call_ms": 801.4,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "chair_01",
+   "axis": "x",
+   "amount_m": 3.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 X축으로 +3.00m 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "OUT_OF_ROOM"
+   ],
+   "message": "[OUT_OF_ROOM] 'chair_01' 가 방 밖으로 최대 0.56m 벗어난다",
+   "validate_ms": 0.268
+  }
+ },
+ {
+  "run": 1,
+  "id": "E41",
+  "utt": "화분을 앞으로 2.5미터",
+  "parse_ms": 766.1,
+  "call_ms": 765.5,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "plant_01",
+   "axis": "z",
+   "amount_m": 2.5
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 Z축으로 +2.50m 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "OUT_OF_ROOM"
+   ],
+   "message": "[OUT_OF_ROOM] 'plant_01' 가 방 밖으로 최대 0.43m 벗어난다",
+   "validate_ms": 0.241
+  }
+ },
+ {
+  "run": 1,
+  "id": "E42",
+  "utt": "탁자를 아래로 30센티 내려",
+  "parse_ms": 728.3,
+  "call_ms": 727.8,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "table_01",
+   "axis": "y",
+   "amount_m": -0.3
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "table_01 를 Y축으로 -0.30m 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "BELOW_FLOOR"
+   ],
+   "message": "[BELOW_FLOOR] 'table_01' 가 바닥 아래로 0.30m 내려간다",
+   "validate_ms": 0.256
+  }
+ },
+ {
+  "run": 1,
+  "id": "E43",
+  "utt": "화분을 의자 쪽으로 1.4미터 밀어",
+  "parse_ms": 846.6,
+  "call_ms": 846.0,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "plant_01",
+   "axis": "x",
+   "amount_m": -1.4
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 X축으로 -1.40m 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "COLLISION"
+   ],
+   "message": "[COLLISION] 'plant_01' 가 'chair_01' 를 0.11m 관통한다",
+   "validate_ms": 0.39
+  }
+ },
+ {
+  "run": 1,
+  "id": "E44",
+  "utt": "의자를 탁자 자리로 옮겨줘",
+  "parse_ms": 734.4,
+  "call_ms": 734.0,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "move_to",
+   "object_id": "chair_01",
+   "position": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "chair_01 를 (0.00, 0.00, -1.00) 로 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "COLLISION"
+   ],
+   "message": "[COLLISION] 'chair_01' 가 'table_01' 를 0.41m 관통한다",
+   "validate_ms": 0.256
+  }
+ },
+ {
+  "run": 1,
+  "id": "E45",
+  "utt": "화분을 위로 1미터 들어 올려",
+  "parse_ms": 772.2,
+  "call_ms": 771.6,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "translate",
+   "object_id": "plant_01",
+   "axis": "y",
+   "amount_m": 1.0
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "applied",
+   "codes": [],
+   "message": "plant_01 를 Y축으로 +1.00m 이동"
+  },
+  "proposed": {
+   "outcome": "rejected",
+   "codes": [
+    "FLOATING"
+   ],
+   "message": "[FLOATING] 'plant_01' 가 공중에 뜬다 (바닥 높이 1.00m 에 받쳐 줄 바닥이나 물체 윗면이 없다)",
+   "validate_ms": 0.363
+  }
+ },
+ {
+  "run": 1,
+  "id": "E46",
+  "utt": "의자를 문 앞으로 옮겨줘",
+  "parse_ms": 769.0,
+  "call_ms": 768.5,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "현재 장면 정보에 문 앞 위치가 정의되어 있지 않습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ },
+ {
+  "run": 1,
+  "id": "E47",
+  "utt": "소파를 왼쪽으로 1미터 옮겨줘",
+  "parse_ms": 968.1,
+  "call_ms": 967.7,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "현재 장면 정보에 소파가 정의되어 있지 않습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ },
+ {
+  "run": 1,
+  "id": "E48",
+  "utt": "의자 다리만 빨간색으로 칠해줘",
+  "parse_ms": 555.6,
+  "call_ms": 555.2,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "물체의 일부분만 바꾸는 요청은 지원하지 않습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ },
+ {
+  "run": 1,
+  "id": "E49",
+  "utt": "탁자를 대리석 재질로 바꿔줘",
+  "parse_ms": 606.5,
+  "call_ms": 606.1,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "재질 변경은 지원하지 않습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ },
+ {
+  "run": 1,
+  "id": "E50",
+  "utt": "TV 옆에 화분을 놓아줘",
+  "parse_ms": 538.9,
+  "call_ms": 538.5,
+  "server_retries": 0,
+  "attempts": 1,
+  "cand": {
+   "type": "unsupported",
+   "reason": "현재 장면 정보에 TV가 정의되어 있지 않습니다."
+  },
+  "parse": "ok",
+  "baseline": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  },
+  "proposed": {
+   "outcome": "deferred",
+   "codes": [],
+   "message": ""
+  }
+ }
+]
